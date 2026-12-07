@@ -1,0 +1,20 @@
+{
+  "name": "causalmodels",
+  "package": "causalmodels",
+  "version": "1.0.0",
+  "title": "مكتبة causalmodels — مكتبة causalmodels للغة APL للغة APL",
+  "description": "مكتبة causalmodels للغة APL. كلمات عربية للغة APL تلف حزمة causalmodels.",
+  "entry": "causalmodels_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "causalmodels"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "causalmodels"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-causalmodels"
+}
