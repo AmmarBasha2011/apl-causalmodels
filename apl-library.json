@@ -1,20 +1,21 @@
 {
- "name": "causalmodels",
- "package": "causalmodels",
- "version": "1.0.0",
- "title": "مكتبة causalmodels للغة APL",
- "description": "موديلات سببية بأسماء عربية: تقدير LiNGAM، ومعالجة أخطاء الملاءمة.",
- "entry": "causalmodels_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "causalmodels"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "causalmodels"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-causalmodels"
+  "name": "causalmodels",
+  "package": "causalmodels",
+  "version": "1.0.0",
+  "title": "مكتبة causalmodels للغة APL",
+  "description": "موديلات سببية بأسماء عربية: تقدير LiNGAM، ومعالجة أخطاء الملاءمة. Needs statsmodels (about 12 MB); its own metadata declares nothing.",
+  "entry": "causalmodels_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "causalmodels",
+    "statsmodels"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "causalmodels"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-causalmodels"
 }
